@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Automation Templates - Download & Deploy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.3em;
+            opacity: 0.95;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-name {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 2.5em;
+            color: #764ba2;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .product-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            color: #555;
+        }
+
+        .product-features li:before {
+            content: "✓";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .crypto-section {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 60px;
+        }
+
+        .crypto-section h2 {
+            color: #764ba2;
+            font-size: 2em;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .payment-steps {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .step-title {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+
+        .wallet-addresses {
+            display: grid;
+            gap: 20px;
+        }
+
+        .wallet-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .wallet-card h4 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .address-box {
+            background: rgba(255,255,255,0.2);
+            padding: 15px;
+            border-radius: 5px;
+            word-break: break-all;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+
+        .address-label {
+            font-size: 0.8em;
+            opacity: 0.8;
+            margin-bottom: 5px;
+        }
+
+        .disclaimer {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 5px;
+        }
+
+        .disclaimer p {
+            color: #856404;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+            padding: 20px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            .products-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 Python Automation Templates</h1>
+            <p>Production-Ready Scripts for Web Scraping, Data Analysis & API Integration</p>
+        </header>
+
+        <section class="products-grid">
+            <!-- Product 1: Web Automation Bot -->
+            <div class="product-card">
+                <h3 class="product-name">Web Automation Bot</h3>
+                <p>Automate repetitive browser tasks with intelligent Selenium-based automation. Perfect for data extraction, form filling, and workflow automation.</p>
+                <div class="product-price">$29</div>
+                <ul class="product-features">
+                    <li>Selenium WebDriver integration</li>
+                    <li>Cross-browser compatibility (Chrome/Firefox)</li>
+                    <li>Dynamic element detection & handling</li>
+                    <li>Error recovery and retry logic</li>
+                    <li>Docker deployment ready</li>
+                    <li>Complete documentation included</li>
+                </ul>
+            </div>
+
+            <!-- Product 2: Data Analyzer Toolkit -->
+            <div class="product-card">
+                <h3 class="product-name">Data Analyzer Toolkit</h3>
+                <p>Powerful data processing and visualization toolkit using pandas, numpy, and matplotlib. Transform raw data into actionable insights.</p>
+                <div class="product-price">$39</div>
+                <ul class="product-features">
+                    <li>Pandas & NumPy data pipelines</li>
+                    <li>Automated report generation (PDF/Excel)</li>
+                    <li>Interactive matplotlib visualizations</li>
+                    <li>Statistical analysis functions</li>
+                    <li>Data cleaning and normalization utilities</li>
+                    <li>Scheduled execution templates</li>
+                </ul>
+            </div>
+
+            <!-- Product 3: API Integration Suite -->
+            <div class="product-card">
+                <h3 class="product-name">API Integration Suite</h3>
+                <p>RESTful API client framework with authentication handling, rate limiting, and webhook management. Connect to any modern API effortlessly.</p>
+                <div class="product-price">$34</div>
+                <ul class="product-features">
+                    <li>Requests-based API client library</li>
+                    <li>OAuth2 & API key authentication</li>
+                    <li>Automatic rate limiting & backoff</li>
+                    <li>Webhook receiver framework</li>
+                    <li>JSON parsing and validation</li>
+                    <li>Error handling and logging utilities</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Crypto Payment Instructions -->
+        <section class="crypto-section">
+            <h2>💰 How to Purchase via Cryptocurrency</h2>
+            
+            <div class="payment-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-title">Select Your Product(s)</div>
+                        <p>Note down the product name(s) and total amount you wish to purchase. For multiple products, simply add up the prices.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-title">Make Cryptocurrency Payment</div>
+                        <p>Send the exact amount to one of the wallet addresses below. We accept Bitcoin and Ethereum.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-title">Email for Delivery</div>
+                        <p>After payment confirms (typically 1-6 confirmations), email your transaction hash and product selection to: <strong>delivery@pythonautotemplates.io</strong></p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <div class="step-title">Receive Your Products</div>
+                        <p>You'll receive a download link within 2 hours during business days (EST). Weekend/holiday processing may take up to 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="text-align: center; margin-bottom: 25px; color: #764ba2;">Wallet Addresses</h3>
+            
+            <div class="wallet-addresses">
+                <div class="wallet-card">
+                    <h4>₿ Bitcoin (BTC)</h4>
+                    <p style="margin-bottom: 10px;">Send exact USD amount equivalent at current rate to:</p>
+                    <div class="address-box">
+                        <div class="address-label">Bitcoin Address (Testnet):</div>
+                        tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx
+                    </div>
+                    <p style="margin-top: 10px; font-size: 0.9em;">For mainnet payments, contact for address verification</p>
+                </div>
+
+                <div class="wallet-card">
+                    <h4>Ξ Ethereum (ETH)</h4>
+                    <p style="margin-bottom: 10px;">Send exact USD amount equivalent at current rate to:</p>
+                    <div class="address-box">
+                        <div class="address-label">Ethereum Address (Testnet):</div>
+                        0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+                    </div>
+                    <p style="margin-top: 10px; font-size: 0.9em;">For mainnet payments, contact for address verification</p>
+                </div>
+            </div>
+
+            <div class="disclaimer">
+                <strong>⚠️ Important:</strong><br>
+                - These are testnet addresses for demonstration. Mainnet payment addresses provided upon order initiation.<br>
+                - Always verify transaction hash before emailing for delivery.<br>
+                - Refund policy: 14-day refund if products don't meet specifications (email within period).<br>
+                - No personal data stored; payment verification only.
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Python Automation Templates | All rights reserved</p>
+            <p style="margin-top: 10px;">Built for developers, by developers 🚀</p>
+        </footer>
+    </div>
+</body>
+</html>
